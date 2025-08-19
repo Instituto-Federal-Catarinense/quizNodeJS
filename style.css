@@ -1,0 +1,71 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f0f2f5;
+    line-height: 1.6;
+}
+
+.quiz-container {
+    max-width: 800px;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.question {
+    margin-bottom: 20px;
+}
+
+.form-check {
+    padding: 1rem;
+    border: 1px solid #dee2e6;
+    border-radius: 0.5rem;
+    margin-bottom: 0.5rem;
+    transition: background-color 0.2s;
+}
+
+.form-check:hover {
+    background-color: #f8f9fa;
+}
+
+.form-check-input:checked {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.hidden {
+    display: none;
+}
+
+.correct-answer {
+    color: #198754;
+    font-weight: bold;
+}
+
+.incorrect-answer {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+.rationale {
+    font-style: italic;
+    color: #6c757d;
+    font-size: 0.9em;
+}
+
+.your-answer {
+    font-weight: bold;
+}
+
+.code-block {
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-left: 4px solid #007bff;
+    padding: 15px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-family: 'Courier New', Courier, monospace;
+    white-space: pre-wrap;
+    word-break: break-all;
+    border-radius: 5px;
+}
